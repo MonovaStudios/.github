@@ -15,10 +15,10 @@ Monova designs and builds web apps, Discord bots, APIs and dashboards for commun
 
 | | |
 |---|---|
-| **[Web apps](https://monova.studio/services)** | Community hubs, stores, member areas and brand sites that load fast, look the part and are easy for you to run. |
-| **[Discord bots](https://monova.studio/services)** | Bots built around how your server actually runs: moderation, economy, levelling, tickets and live alerts. |
+| **[Web apps](https://monova.studio/services/web-development)** | Community hubs, stores, member areas and brand sites that load fast, look the part and are easy for you to run. |
+| **[Discord bots](https://monova.studio/bots)** | Bots built around how your server actually runs: moderation, economy, levelling, tickets and live alerts. |
 | **[Dashboards](https://monova.studio/services)** | Control panels your team will actually open: live stats, player and member management, roles and settings in one place. |
-| **[APIs and integrations](https://monova.studio/services)** | The connective tissue: game server and third-party APIs, webhooks, auth and the services that keep everything in sync. |
+| **[APIs and integrations](https://monova.studio/services/nodejs-development)** | The connective tissue: game server and third-party APIs, webhooks, auth and the services that keep everything in sync. |
 
 And everything in between: interface design, hosting, integrations with the tools you already use, and maintenance once it is live.
 
